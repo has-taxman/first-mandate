@@ -4,13 +4,13 @@
     {
       "name": "first-mandate",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "5500", "--directory", "C:\\Users\\hasnatr\\OneDrive - Alphatax\\Documents\\Investec Project"],
+      "runtimeArgs": ["-m", "http.server", "5500", "--directory", "C:\\Users\\hasna\\Projects\\first-mandate"],
       "port": 5500
     },
     {
       "name": "e1-servertech",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "5520", "--directory", "C:\\Users\\hasnatr\\OneDrive - Alphatax\\Documents\\Investec Project\\e1-servertech-site"],
+      "runtimeArgs": ["-m", "http.server", "5520", "--directory", "C:\\Users\\hasna\\Projects\\first-mandate\\e1-servertech-site"],
       "port": 5520
     }
   ]
