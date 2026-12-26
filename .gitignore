@@ -1,0 +1,19 @@
+# Backup / upload bundles (kept on disk, not tracked)
+*.zip
+
+# OS clutter
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
+
+# Claude Code local settings (may contain machine-specific config)
+.claude/settings.local.json
+
+# Logs / temp
+*.log

@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "first-mandate",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "5500", "--directory", "C:\\Users\\hasnatr\\OneDrive - Alphatax\\Documents\\Investec Project"],
+      "port": 5500
+    },
+    {
+      "name": "e1-servertech",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "5520", "--directory", "C:\\Users\\hasnatr\\OneDrive - Alphatax\\Documents\\Investec Project\\e1-servertech-site"],
+      "port": 5520
+    }
+  ]
+}
